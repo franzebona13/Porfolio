@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Franz Jan Eboña — Computer Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Franz Jan Eboña, a Computer Engineering student building across hardware and software — Arduino systems, digital logic circuits, and web applications." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <h1 class="logo">Portfolio <span class="logo-tag">CPE</span></h1>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero fade-up">
+    <div class="hero-inner">
+      <div class="chip-frame">
+        <span class="pin top p1"></span><span class="pin top p2"></span><span class="pin top p3"></span>
+        <span class="pin bottom p1"></span><span class="pin bottom p2"></span><span class="pin bottom p3"></span>
+        <div class="ring">
+          <img src="images/profile1.jpg" alt="Portrait of Franz Jan Eboña" width="168" height="168" />
+        </div>
+      </div>
+      <p class="hero-eyebrow">Computer Engineering Student</p>
+      <h2>Hi, I'm <span>Franz Jan Eboña</span></h2>
+      <p>I build at the intersection of hardware and software — from Arduino-driven circuits to responsive web applications — turning logic on paper into working systems.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="fade-up">
+    <div class="section-inner">
+      <p class="eyebrow">// About</p>
+      <h2>Who I Am</h2>
+      <p class="about-text">I'm a motivated Computer Engineering student with a strong interest in technology and problem-solving. I enjoy projects that challenge me to apply theoretical knowledge to real, working solutions — whether that's a circuit on a breadboard or an interface in the browser. Through continuous, hands-on learning, I'm building the technical range and critical thinking to contribute meaningfully wherever I work next.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="fade-up">
+    <div class="section-inner">
+      <p class="eyebrow">// Skills</p>
+      <h2>What I Work With</h2>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <div class="icon">⚙️</div>
+          <h3>Hardware</h3>
+          <ul>
+            <li>Arduino &amp; microcontrollers</li>
+            <li>Digital logic circuit design</li>
+            <li>Analog electronics circuits</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="icon">💻</div>
+          <h3>Software</h3>
+          <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Web application development</li>
+            <li>Arduino IDE</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="fade-up">
+    <div class="section-inner">
+      <p class="eyebrow">// Projects</p>
+      <h2>Selected Work</h2>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="software" aria-pressed="false">Software</button>
+        <button class="filter-btn" data-filter="hardware" aria-pressed="false">Hardware</button>
+      </div>
+
+      <div class="project-section" data-category="software">
+        <h3>Software Projects</h3>
+        <div class="project-grid">
+          <div class="project-card">
+            <h4>The Guessing Game Number</h4>
+            <p>An interactive web app (Mystery Number Hunt) built with HTML, CSS, and JavaScript. It generates a random number and gives instant feedback on each guess, pairing a clean interface with a responsive layout.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Game1.jfif" alt="Guessing game screenshot" class="preview" decoding="async" />
+                <img src="images/Game2.jfif" alt="Guessing game screenshot" class="preview" decoding="async" />
+                <img src="images/Game3.jfif" alt="Guessing game screenshot" class="preview" decoding="async" />
+                <img src="images/Game4.jfif" alt="Guessing game screenshot" class="preview" decoding="async" />
+                <img src="images/Game5.jfif" alt="Guessing game screenshot" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Inventory System</h4>
+            <p>A web-based inventory management app built with HTML, CSS, and JavaScript.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/inventory1.jpeg" alt="Inventory system screenshot" class="preview" decoding="async" />
+                <img src="images/inventory2.jpeg" alt="Inventory system screenshot" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/inventoryvid.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-section" data-category="hardware">
+        <h3>Hardware Projects</h3>
+        <div class="project-grid">
+          <div class="project-card">
+            <h4>Lamp</h4>
+            <p>A device that automatically turns on when there is no ambient light.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Lamp.jpeg" alt="Automatic lamp circuit" class="preview" decoding="async" />
+                <img src="images/Lamp.jpeg" alt="Automatic lamp circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Gravity Shift</h4>
+            <p>A ball navigates a maze by tilting the platform to simulate gravity changes, controlled with an Arduino, servo motors, and a UI controller — with an ultrasonic sensor detecting the finish point.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Techno.jfif" alt="Gravity Shift maze device" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/Techno.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Amplifier &amp; Speaker</h4>
+            <p>An amplifier boosts an audio signal, which is then output through a speaker.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Amp1.jpeg" alt="Amplifier and speaker build" class="preview" decoding="async" />
+                <img src="images/Amp2.jpeg" alt="Amplifier and speaker build" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Running LED</h4>
+            <p>A running LED circuit using a 555 timer in astable mode to generate clock pulses, counted by a CD4017 decade counter to light LEDs sequentially.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Running led.jpg" alt="Running LED circuit" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/RunningLed.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Music Visualizer (4×4 Matrix)</h4>
+            <p>A music-reactive LED device using a microphone and Arduino to display sound levels.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/music.jpg" alt="Music visualizer LED matrix" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/music.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Arduino Digital Combination Lock</h4>
+            <p>A secure digital lock powered by Arduino that grants access only when the correct combination is entered via a keypad.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Lock.jpg" alt="Arduino combination lock" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/Lock.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Obstacle Avoidance &amp; Line Follower</h4>
+            <p>An Arduino-based system integrating an ultrasonic sensor, IR sensors, and a servo motor to detect obstacles and follow a predefined line, adjusting movement automatically.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Obstacle.jpg" alt="Obstacle avoidance and line follower robot" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/Obstacle.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Diode Transistor Logic (DTL)</h4>
+            <p>Diode-Transistor Logic circuits combine diodes and a transistor to perform basic logic functions.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/diode logic.png" alt="Diode transistor logic circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Resistor Transistor Logic (RTL)</h4>
+            <p>RTL circuits perform digital logic using resistors and a transistor for output amplification.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/RTL.jpg" alt="Resistor transistor logic circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Boolean Function Implementation Using Basic Gates</h4>
+            <p>A logical expression realized by interconnecting AND, OR, and NOT gates to process binary inputs and produce the correct logical output.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Plate2.jpg" alt="Boolean function circuit using basic gates" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Simplifying Boolean Expressions</h4>
+            <p>Reducing a logic expression to its simplest form without changing its output — making circuits easier, faster, and more efficient.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Plate3.jpg" alt="Simplified Boolean expression circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Sum of Minterms &amp; Product of Maxterms</h4>
+            <p>Sum of Minterms (SOP) is an OR of AND terms producing an output of 1; Product of Maxterms (POS) is an AND of OR terms producing an output of 0.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Plate2.jfif" alt="Sum of minterms circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Sum of Minterms &amp; Product of Maxterms (Variant)</h4>
+            <p>A second implementation demonstrating the same SOP/POS principles on a different Boolean expression.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Plate4.jpg" alt="Product of maxterms circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Display 0–9 Using a 7-Segment Display</h4>
+            <p>A 7-segment display shows digits 0–9 by lighting specific segments (a–g) in the right combination — widely used in clocks, calculators, and electronic meters.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/Midtermproject.jpg" alt="Seven segment display circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Boolean Functions Using NAND and NOR</h4>
+            <p>Boolean functions implemented using only NAND or NOR gates, which are universal gates capable of performing AND, OR, and NOT — simplifying design and improving reliability.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/plate5.jpeg" alt="NAND and NOR gate circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>2-Bit Parallel Adder</h4>
+            <p>A combinational circuit that adds two 2-bit binary numbers simultaneously using XOR, AND, and OR gates, with the sum and carry-out displayed on LEDs.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/plate6.jpg" alt="2-bit parallel adder circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>JK Flip-Flop (74HC73) Counter (0–9)</h4>
+            <p>Four 74HC73 JK flip-flops configured as a 4-bit binary counter that cycles 0000–1001, with a reset circuit clearing the count back to 0 — output shown on LEDs.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/final.jpg" alt="JK flip-flop decade counter circuit" class="preview" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h4>Robotic Arm</h4>
+            <p>A robotic arm is an automated electromechanical system that replicates the functions of a human arm through the use of joints, actuators, and control systems. It is widely used in industrial and research applications to improve efficiency, precision, and safety in performing tasks such as material handling, assembly, and sorting processes.</p>
+            <div class="media-scroll">
+              <div class="media-track">
+                <img src="images/robotic1.jpg" alt="Robotic arm build" class="preview" decoding="async" />
+                <img src="images/robotic2.jpg" alt="Robotic arm build" class="preview" decoding="async" />
+                <video class="preview" preload="metadata" muted playsinline>
+                  <source src="video/roboticvid.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Media preview">
+    <div class="lightbox-content">
+      <button class="close" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <video id="lightbox-video" controls></video>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section id="contact" class="fade-up contact">
+    <div class="section-inner">
+      <p class="eyebrow"> Contact</p>
+      <h2>Let's Connect</h2>
+      <p>Interested in collaborating or talking tech? I'd love to hear from you.</p>
+      <a href="mailto:franzebona13@gmail.com" class="btn contact-btn">Send Email</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Franz Jan Eboña — Computer Engineering Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
